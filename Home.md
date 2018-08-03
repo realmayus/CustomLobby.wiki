@@ -12,9 +12,9 @@ CustomLobby has a lot of useful functions like:
 * Shop (build in progress)
 * Friends (build in progress)
 * Trolling Commands (build in progress)
-* [Nick](https://github.com/MayusYT/CustomLobby/wiki/Nick)
+* [Nick](https://github.com/MayusYT/CustomLobby/wiki/Funktion-Nick)
 * Build mode
-* [Easy Gamemode change](https://github.com/MayusYT/CustomLobby/wiki/Gamemode)
+* [Easy Gamemode change](https://github.com/MayusYT/CustomLobby/wiki/Funktion-Gamemode)
 
 And much more
 
