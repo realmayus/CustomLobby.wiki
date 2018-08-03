@@ -4,9 +4,9 @@ CustomLobby has an easy Gamemode command.
 ## Usage
 
 ### Gamemode Creativ
-> /c
+> /c  
 Permission CustomLobby.Gamemode.c
 ### Gamemode Survival
-> /s
+> /s  
 Permission CustomLobby.Gamemode.s
 
