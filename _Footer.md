@@ -1,0 +1,2 @@
+Custom Lobby by [MayusYT](https://github.com/MayusYT) and [Tallerik](https://github.com/Tallerik)   
+Released under _GNU General Public License v3.0_ [Read it here](https://github.com/MayusYT/CustomLobby/blob/master/LICENSE)
