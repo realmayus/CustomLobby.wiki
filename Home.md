@@ -22,4 +22,4 @@ Just drag _CustomLobby_ in your _/plugins_ [Download Here (Comming Soon)](https:
 
 
 # Issues
-If you fóund an issue, you can report it [here](https://github.com/MayusYT/CustomLobby/issues)
+If you found an issue, you can report it [here](https://github.com/MayusYT/CustomLobby/issues)
