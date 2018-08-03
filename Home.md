@@ -18,7 +18,7 @@ CustomLobby has a lot of useful functions like:
 And much more
 
 # Installation
-Just drag _CustomLobby_ in your _/plugins_ [Download Here (Comming Soon)](https://github.com/MayusYT/CustomLobby/releases) folder and reload the server
+Just drag _CustomLobby_ in your _/plugins_ [Download Here (Coming Soon)](https://github.com/MayusYT/CustomLobby/releases) folder and reload the server
 
 
 # Issues
