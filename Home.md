@@ -3,7 +3,7 @@ Welcome to the CustomLobby wiki!
 # What is CustomLobby
 CustomLobby is a very powerful all-in-one Spigot/BungeeCord plugin for your server network.
 
-# Functions
+# Features
 CustomLobby has a lot of useful functions like:
 * BungeeCord Support (build in progress)
 * Economy
