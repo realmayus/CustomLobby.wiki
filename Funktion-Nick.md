@@ -4,7 +4,8 @@ CustomLobby has an powerful onboard nick command.
 ## Usage
 
 ### Nick yourself
-> /nick <NickName/off>
+> /nick <NickName/off>  
+Permission CustomLobby.nick
 ### Nick others
-> /nickplayer <Player> <Nickname/off>
-
+> /nickplayer <Player> <Nickname/off>  
+Permission CustomLobby.nickother
